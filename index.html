@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Marynell 💜</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #000000, #2e003e);
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }h1 {
+    font-size: 3em;
+    margin-top: 30px;
+    color: #d8a4ff;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #a64dff; }
+    to { text-shadow: 0 0 25px #d580ff; }
+}
+
+.section {
+    padding: 40px 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(170, 0, 255, 0.3);
+}
+
+button {
+    background: #a64dff;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d580ff;
+    transform: scale(1.05);
+}
+
+.gallery img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+.hidden {
+    display: none;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 10px;
+}
+
+footer {
+    margin: 40px 0;
+    color: #ccc;
+}
+
+</style>
+</head>
+<body><h1>Happy Birthday Marynell 💜</h1><div class="section card">
+    <h2>💌 Message</h2>
+    <p>
+        Happy Birthday, Marynell! 🎉
+        <br><br>
+       💜 I just want to take a moment to appreciate you for the amazing 3 years of friendship we’ve shared—through everything, you’ve been one of the most genuine and unforgettable people in our circle of 8. Your energy, your pagiging luodan kaayo in the funniest and most lovable way, and your endless love for BL and anime make you so uniquely you, and honestly, that’s what makes you special to all of us. You’ve brought laughter, chaos, and comfort into our lives in ways you probably don’t even realize, and I’m really grateful to have you as part of my life. No matter where life takes us, I hope you never change who you are, because that version of you is already more than enough 💜 💜
+    </p>
+    <button onclick="showMore()">Click for more 💜</button>
+    <p id="more" class="hidden">
+        Thank you for being part of our life. Through ups and downs, you've been someone unforgettable.
+        I hope this year brings you happiness, success, and everything your heart desires ✨
+    </p>
+</div><div class="section card">
+    <h2>📸 Our 3-Year Journey</h2>
+    <p>Replace these with your real photos 💜</p>
+    <div class="gallery">
+        <img src="/received_2067241873819363.jpeg">
+        <img src="/received_903817415804684.jpeg">
+        <img src="/received_2192004984668826.jpeg">
+        <img src="/received_1664204117922141.jpeg">
+    </div>
+</div><div class="section card">
+    <h2>🎮 Mini Game</h2>
+    <p>Guess the secret word 💜</p>
+    <input type="text" id="guess" placeholder="Type your answer...">
+    <br>
+    <button onclick="checkGuess()">Submit</button>
+    <p id="result"></p>
+</div><div class="section card">
+    <h2>✨ Quote</h2>
+    <p>
+        "Some people come into our lives and make everything brighter just by being there."
+    </p>
+</div><footer>
+    Made with 💜 just for Marynell
+</footer><script>
+function showMore() {
+    document.getElementById("more").classList.toggle("hidden");
+}
+
+function checkGuess() {
+    let answer = document.getElementById("guess").value.toLowerCase();
+    let result = document.getElementById("result");
+
+    if(answer === "marya" || answer === "marynell"){
+        result.innerHTML = "💜 Correct! You are truly special!";
+    } else {
+        result.innerHTML = "💭 Try again! Hint: It's her name.";
+    }
+}
+</script></body>
+</html>
